@@ -1,16 +1,3 @@
-# journal_entry
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Journal Entry Page Outputs:-
+<img width="1805" height="907" alt="image" src="https://github.com/user-attachments/assets/6b1fa3b0-8ea3-426b-a691-f2e799429aab" />
+<img width="1713" height="910" alt="image" src="https://github.com/user-attachments/assets/e5355365-c98e-4611-855f-eb26c988aec0" />
